@@ -1,0 +1,2 @@
+# -localStorage
+redirect to talabtak
